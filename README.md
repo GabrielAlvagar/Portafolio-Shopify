@@ -29,5 +29,3 @@ Si usas el repositorio especial `tuusuario.github.io`, la dirección será `http
 
 - Agregar enlaces de GitHub y LinkedIn cuando estén confirmados.
 - Sustituir las composiciones visuales por capturas autorizadas si se obtienen.
-- Ampliar Fetchly Labs únicamente con información verificable o aprobada para publicación.
-- Actualizar Gymshark cuando exista un prototipo funcional; hasta entonces debe conservar la etiqueta de concepto.
