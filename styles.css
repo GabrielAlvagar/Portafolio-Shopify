@@ -103,70 +103,67 @@ nav a:hover,nav a:focus-visible{color:var(--blue)}
 .project-featured .project-copy {
   align-self: center;
 }
-.victory-cover {
-  align-self: center;
-  display: block;
-  background: #e7efff;
+.carousel-track {
+  display: flex;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scroll-snap-type: x mandatory;
+  background: #102752;
 }
-.victory-cover img {
+.project-carousel.is-ready .carousel-track {
+  scrollbar-width: none;
+}
+.carousel-track > a {
+  display: block;
+  flex: 0 0 100%;
+  min-width: 0;
+  aspect-ratio: 2.18 / 1;
+  scroll-snap-align: start;
+}
+.carousel-track > a:focus-visible {
+  outline-color: #fff;
+  outline-offset: -5px;
+}
+.carousel-track img {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: contain;
 }
-.victory-cover:focus-visible {
-  outline-offset: -4px;
+.carousel-bar:not([hidden]) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .7rem;
+  min-height: 52px;
+  padding: .35rem .65rem .35rem .85rem;
 }
-.victory-gallery {
-  grid-column: 1 / -1;
-  padding: 1rem clamp(1.35rem, 3vw, 2.75rem);
-  border-top: 1px solid var(--line);
+.carousel-caption {
+  color: var(--muted);
+  font-size: .875rem;
 }
-.victory-gallery summary {
-  width: fit-content;
-  padding: .35rem 0;
+.carousel-buttons {
+  display: flex;
+  flex: none;
+  gap: .35rem;
+}
+.carousel-buttons button {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  place-items: center;
+  border: 1px solid #a8bfe6;
+  border-radius: 7px;
+  background: #fff;
   color: #1245b6;
-  font-weight: 700;
+  font-size: 1.6rem;
+  line-height: 1;
   cursor: pointer;
 }
-.victory-gallery summary:hover {
-  text-decoration: underline;
-}
-.victory-gallery p {
-  margin: .5rem 0 1rem;
-  color: var(--muted);
-  font-size: .875rem;
-}
-.victory-gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr));
-  gap: 1rem;
-  margin-bottom: .5rem;
-}
-.victory-gallery-grid figure {
-  min-width: 0;
-  margin: 0;
-}
-.victory-gallery-grid a {
-  display: block;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: #f6f9ff;
-}
-.victory-gallery-grid a:hover {
+.carousel-buttons button:hover {
   border-color: var(--blue);
-}
-.victory-gallery-grid img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 3;
-  object-fit: contain;
-  border-radius: 7px;
-}
-.victory-gallery-grid figcaption {
-  margin-top: .4rem;
-  color: var(--muted);
-  font-size: .875rem;
+  background: #f3f7ff;
 }
 .project-top {
   display: flex;
